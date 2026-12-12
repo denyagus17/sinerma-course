@@ -3,145 +3,184 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071a38">
+  <meta name="theme-color" content="#082653">
   <title>SINERMA COURSE | Bimbingan Belajar Matematika</title>
-  <meta name="description" content="SINERMA COURSE — bimbingan belajar matematika dengan program Privat, Group, dan Reguler untuk SD/MI, SMP/MTs, SMA/SMK, serta Umum/Olimpiade.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--navy:#071a38;--navy2:#0b2d64;--blue:#1d4ed8;--gold:#cfa349;--gold2:#f3d27a;--ink:#14233d;--muted:#64748b;--line:#e5eaf2;--paper:#f7f9fc}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-    .topbar{background:#041229;color:#dbeafe;font-size:12px}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:9px 0;flex-wrap:wrap}
-    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid #edf0f5}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:12px;min-width:0}.mark{width:45px;height:45px;border-radius:13px;background:var(--navy);display:grid;place-items:center;color:var(--gold2);font-family:Georgia,serif;font-size:24px;font-weight:bold;border:2px solid var(--gold);box-shadow:0 5px 14px #071a3820}.brand-name{font:800 20px Manrope,sans-serif;letter-spacing:1px;color:var(--navy);line-height:1}.brand-name span{color:#b88931}.brand small{display:block;color:#64748b;font-size:10px;letter-spacing:.2px;margin-top:5px}
-    .links{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:700;color:#475569}.links a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;padding:12px 18px;font-weight:800;font-size:13px;transition:.2s}.nav-cta{background:var(--navy);color:white}.nav-cta:hover,.btn-primary:hover{background:#123d70;transform:translateY(-1px)}.menu-btn{display:none;background:white;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:20px}
-    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 15%,#1e4c8d 0,transparent 31%),linear-gradient(125deg,#06152e 0%,#092957 60%,#0b4770 100%);color:white;padding:82px 0 86px}.hero:before{content:"∑  π  ∫";position:absolute;right:3%;bottom:-38px;font:800 clamp(100px,20vw,260px) Georgia,serif;color:#fff;opacity:.035;white-space:nowrap}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:54px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(38px,5.4vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-2px;margin:20px 0}.hero h1 em{font-style:normal;color:var(--gold2)}.hero-copy{max-width:590px;color:#d5e3f6;font-size:16px;line-height:1.8}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.btn-primary{background:var(--gold2);color:#182943}.btn-outline{border:1px solid #ffffff65;color:white;background:#ffffff0c}.btn-outline:hover{background:#ffffff18}.hero-note{display:flex;gap:18px;flex-wrap:wrap;margin-top:30px;color:#d2e0f4;font-size:12px}.hero-note span{display:flex;align-items:center;gap:7px}.hero-note b{color:var(--gold2)}
-    .hero-panel{background:#ffffff10;border:1px solid #ffffff2b;border-radius:24px;padding:25px;box-shadow:0 24px 70px #0003;backdrop-filter:blur(8px)}.panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.panel-head strong{font:700 15px Manrope}.panel-head span{font-size:10px;color:var(--gold2);border:1px solid #cfa34988;padding:6px 9px;border-radius:30px}.mini-program{display:flex;align-items:center;gap:13px;padding:14px 0;border-top:1px solid #ffffff20}.mini-icon{width:42px;height:42px;border-radius:13px;background:#ffffff17;display:grid;place-items:center;font-size:19px;color:var(--gold2)}.mini-program strong{display:block;font-size:13px}.mini-program small{display:block;color:#c6d7ef;font-size:11px;margin-top:4px}.panel-foot{border-radius:14px;background:#cfa34920;padding:13px;color:#f8e5b4;font-size:11px;line-height:1.6;margin-top:12px}
-    .trust{background:#fff;position:relative;margin-top:-26px}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 12px 35px #0b1e3b0d;padding:20px 12px}.trust-item{text-align:center;padding:5px 12px;border-right:1px solid var(--line)}.trust-item:last-child{border:0}.trust-item strong{display:block;font:800 14px Manrope;color:var(--navy)}.trust-item small{color:var(--muted);font-size:11px}
-    section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.kicker{font-size:11px;color:#a77a28;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}.section-head h2{font:800 clamp(27px,3.5vw,39px)/1.2 Manrope;color:var(--navy);letter-spacing:-1px;margin:12px 0}.section-head p{color:var(--muted);font-size:14px;line-height:1.8;margin:0}
-    .programs{background:var(--paper)}.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.program-card{background:#fff;border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:0 8px 24px #0b1e3b08;transition:.2s}.program-card:hover{border-color:#b9cbed;box-shadow:0 16px 34px #0b1e3b12;transform:translateY(-3px)}.program-top{padding:22px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px}.program-top.blue{background:linear-gradient(120deg,#07224d,#1d4ed8)}.program-top.amber{background:linear-gradient(120deg,#78350f,#d97706)}.program-top.green{background:linear-gradient(120deg,#064e3b,#059669)}.program-symbol{width:45px;height:45px;background:#ffffff20;border:1px solid #ffffff30;border-radius:13px;display:grid;place-items:center;font-size:21px}.program-top h3{font:800 17px Manrope;margin:0 0 4px}.program-top p{font-size:11px;margin:0;color:#ffffffd6}.pill{font-size:10px;font-weight:800;background:#fff;color:#23344d;border-radius:30px;padding:7px 10px;white-space:nowrap}.program-body{padding:22px}.program-body>p{font-size:13px;line-height:1.75;color:#59677c;min-height:68px}.feature{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border-radius:11px;background:#f6f8fc;margin-top:9px;font-size:11px;line-height:1.5;color:#43536b}.feature i{font-style:normal;color:#b1842d;font-size:15px}
-    .levels-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.level{border:1px solid var(--line);border-radius:16px;padding:22px 17px;background:white;text-align:center}.level .emoji{font-size:27px;margin-bottom:12px}.level strong{display:block;font:800 14px Manrope;color:var(--navy)}.level small{display:block;color:var(--muted);font-size:11px;line-height:1.6;margin-top:7px}
-    .method{background:linear-gradient(135deg,#071a38,#0c3267);color:#fff}.method .section-head h2{color:#fff}.method .section-head p{color:#c7d7ed}.method-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.method-card{border:1px solid #ffffff24;background:#ffffff0c;border-radius:16px;padding:22px}.method-card .num{color:var(--gold2);font:800 24px Manrope}.method-card h3{font:700 15px Manrope;margin:13px 0 8px}.method-card p{font-size:12px;color:#cbd8ea;line-height:1.7;margin:0}
-    .portal{background:#f7f9fc}.portal-box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:30px;box-shadow:0 12px 35px #0b1e3b08}.portal-box h2{font:800 25px Manrope;color:var(--navy);margin:8px 0}.portal-box p{color:var(--muted);font-size:13px;line-height:1.7;margin:0;max-width:650px}.portal-actions{display:flex;gap:10px;flex-wrap:wrap;flex-shrink:0}.portal-actions .btn-primary{background:var(--navy);color:#fff}.portal-actions .btn-light{background:#f1f5fb;color:var(--navy)}
-    .contact{background:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{border:1px solid var(--line);border-radius:18px;padding:25px}.contact-card.dark{background:var(--navy);color:#fff;border:0}.contact-card h3{font:800 19px Manrope;margin-bottom:10px}.contact-card p{font-size:13px;line-height:1.8;color:var(--muted)}.contact-card.dark p{color:#cbd8ea}.contact-line{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-top:1px solid #ffffff20;font-size:13px}.contact-line b{display:block;color:var(--gold2);font-size:10px;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}.contact-card:not(.dark) .contact-line{border-color:var(--line)}.contact-card:not(.dark) .contact-line b{color:#a77a28}
-    footer{background:#041229;color:#aebed4;padding:25px 0;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-inner strong{color:#f3d27a}
-    @media(max-width:850px){.links{gap:15px}.hero-grid{gap:28px}.program-grid{grid-template-columns:1fr 1fr}.program-card:last-child{grid-column:span 2}.levels-grid{grid-template-columns:repeat(2,1fr)}.portal-box{align-items:flex-start;flex-direction:column}}
-    @media(max-width:650px){.wrap{width:min(100% - 30px,560px)}.topbar .wrap{justify-content:center;text-align:center}.nav{height:66px}.menu-btn{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 22px 22px;border-bottom:1px solid var(--line);box-shadow:0 15px 25px #071a3814;flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a{padding:12px 3px;border-bottom:1px solid #f0f2f6}.links .nav-cta{margin-top:12px;text-align:center;justify-content:center}.hero{padding:58px 0 68px}.hero-grid{grid-template-columns:1fr}.hero-copy{font-size:14px}.hero-panel{padding:20px}.trust-grid{grid-template-columns:1fr;gap:12px}.trust-item{border:0;border-bottom:1px solid var(--line);padding:10px}.trust-item:last-child{border:0}section{padding:65px 0}.program-grid{grid-template-columns:1fr}.program-card:last-child{grid-column:auto}.program-body>p{min-height:0}.method-grid{grid-template-columns:1fr}.portal-box{padding:24px}.contact-grid{grid-template-columns:1fr}.brand-name{font-size:17px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+    :root{--navy:#082653;--blue:#164a91;--gold:#cfa349;--ink:#17243a;--muted:#65738a;--paper:#f5f7fb;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{height:78px;background:#fff;border-bottom:1px solid #e7ebf2;display:flex;align-items:center;position:sticky;top:0;z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand svg{width:48px;height:48px;flex:none}
+    .brand-name{font-weight:900;letter-spacing:.055em;color:var(--navy);font-size:19px;line-height:1.1}
+    .brand-sub{font-size:11px;color:#68758a;margin-top:4px}
+    .nav-right{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:700;color:#47566d}
+    .login{background:var(--navy);color:#fff;padding:11px 22px;border-radius:10px;font-weight:800;box-shadow:0 7px 18px #08265325;transition:.2s}
+    .login:hover{background:#123e7c;transform:translateY(-1px)}
+    .hero{background:radial-gradient(circle at 80% 18%,#23569a 0,transparent 33%),linear-gradient(120deg,#071d40,#0d3670 65%,#164a91);color:#fff;padding:58px 0 54px;position:relative;overflow:hidden}
+    .hero:after{content:"∑";position:absolute;right:8%;top:-70px;font-size:390px;font-weight:900;color:#fff;opacity:.035;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:42px;align-items:center;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#f3d27a;background:#ffffff12;border:1px solid #ffffff26;border-radius:999px;padding:8px 13px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    h1{font-size:clamp(34px,5vw,55px);line-height:1.08;letter-spacing:-.04em;margin:19px 0 15px;max-width:690px}
+    h1 span{color:#f0c86d}
+    .hero p{color:#d8e4f6;font-size:16px;line-height:1.75;max-width:620px;margin:0}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+    .btn-gold{background:var(--gold);color:#102341;padding:13px 21px;border-radius:10px;font-weight:900;font-size:13px}
+    .btn-outline{border:1px solid #ffffff70;color:#fff;padding:13px 21px;border-radius:10px;font-weight:800;font-size:13px}
+    .hero-note{border:1px solid #ffffff28;background:#ffffff12;border-radius:18px;padding:23px;backdrop-filter:blur(8px)}
+    .hero-note .symbol{width:54px;height:54px;border-radius:15px;background:#cfa34924;color:#f3d27a;display:grid;place-items:center;font-size:28px;font-weight:900}
+    .hero-note h3{margin:17px 0 7px;font-size:18px}
+    .hero-note p{font-size:13px;line-height:1.65}
+    .section{padding:43px 0}
+    .section-head{text-align:center;margin-bottom:25px}
+    .kicker{color:#a77b25;text-transform:uppercase;font-weight:900;font-size:10px;letter-spacing:.16em}
+    h2{font-size:clamp(24px,3vw,32px);color:var(--navy);margin:8px 0}
+    .section-head p{color:var(--muted);font-size:13px;margin:0}
+    .programs{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:#fff;border:1px solid #e6ebf3;border-radius:16px;overflow:hidden;box-shadow:0 9px 28px #152d5010;display:flex;flex-direction:column}
+    .card-top{padding:19px 20px;color:#fff;background:linear-gradient(120deg,#082653,#174d91);display:flex;align-items:center;gap:13px}
+    .card:nth-child(2) .card-top{background:linear-gradient(120deg,#8a641d,#c99a3d)}
+    .card:nth-child(3) .card-top{background:linear-gradient(120deg,#124c48,#188174)}
+    .card-icon{height:43px;width:43px;border-radius:12px;background:#ffffff20;border:1px solid #ffffff38;display:grid;place-items:center;font-size:21px}
+    .card-top h3{font-size:16px;margin:0 0 3px}
+    .card-top small{font-size:11px;color:#ffffffd9}
+    .card-body{padding:18px 20px 20px;flex:1}
+    .card-body p{font-size:13px;line-height:1.65;color:#58667b;margin:0 0 13px}
+    .points{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+    .points li{display:flex;gap:9px;font-size:12px;line-height:1.5;color:#34445c}
+    .check{color:#16836f;font-weight:1000}
+    .advantages{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+    .adv{background:#fff;border:1px solid #e7ecf3;border-radius:14px;padding:17px 15px;text-align:center}
+    .adv-icon{height:42px;width:42px;margin:0 auto 10px;border-radius:12px;background:#eef3fb;color:var(--blue);display:grid;place-items:center;font-size:20px}
+    .adv h3{font-size:13px;color:var(--navy);margin:0 0 5px}
+    .adv p{font-size:11px;line-height:1.55;color:var(--muted);margin:0}
+    .login-band{padding:0 0 42px}
+    .login-panel{background:linear-gradient(110deg,#082653,#164a91);border-radius:18px;padding:25px 30px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 14px 32px #08265322}
+    .login-panel h2{color:#fff;font-size:22px;margin:0 0 6px}
+    .login-panel p{margin:0;color:#d5e2f5;font-size:12px}
+    .login-panel .login{background:var(--gold);color:#142642;white-space:nowrap}
+    footer{background:#061a36;color:#bdcce0;padding:17px 0;font-size:11px}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-note{display:none}.programs{grid-template-columns:1fr}.advantages{grid-template-columns:repeat(2,1fr)}.hero{padding:47px 0}.nav-right>a:not(.login){display:none}}
+    @media(max-width:480px){.wrap{width:min(100% - 28px,1160px)}header{height:68px}.brand svg{width:41px;height:41px}.brand-name{font-size:16px}.brand-sub{font-size:10px}.login{padding:10px 15px}.hero p{font-size:14px}.section{padding:34px 0}.login-panel{padding:22px;align-items:flex-start;flex-direction:column}.login-panel .login{width:100%;text-align:center}.advantages{gap:9px}.adv{padding:14px 10px}}
   </style>
 </head>
 <body>
-  <div class="topbar"><div class="wrap"><span>📍 Jl. Basuki Rahmad Gg Melati No. 07, Tuban</span><span>WhatsApp: 085655486710</span></div></div>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#beranda" aria-label="SINERMA COURSE Beranda"><div class="mark">∑</div><div><div class="brand-name">SINERMA <span>COURSE</span></div><small>Bimbingan Belajar Matematika</small></div></a>
-      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false">☰</button>
-      <nav class="links" id="navLinks"><a href="#program">Program Les</a><a href="#jenjang">Jenjang</a><a href="#pembelajaran">Pembelajaran</a><a href="#kontak">Kontak</a><a class="nav-cta" href="https://script.google.com/macros/s/AKfycbyAwH2SQ3BjDZ3n4Gi2EwtDbxGwStKQGshEXaHFTcJeBiFvHbpuXSmpsL6To8k4PYju/exec" target="_blank" rel="noopener">Masuk Portal ↗</a></nav>
+      <a class="brand" href="#" aria-label="SINERMA COURSE">
+        <!-- Logo SVG disalin dari logo panel login pada website SINERMA COURSE -->
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="Logo SINERMA">
+          <path d="M18 16 H68 V30 H63 C63 22 59 21 50 21 H31 L54 49 L31 77 H55 L50 85 H18 L43 51 Z" fill="#0B2D64"/>
+          <polygon points="18,16 32,16 54,49 46,56" fill="#CFA349"/>
+          <polygon points="68,38 92,85 44,85" fill="#0B2D64"/>
+          <polygon points="66,43 86,82 47,82" fill="#CFA349"/>
+        </svg>
+        <span><span class="brand-name">SINERMA COURSE</span><span class="brand-sub">Bimbingan Belajar Matematika</span></span>
+      </a>
+      <nav class="nav-right">
+        <a href="#program">Program Les</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a class="login" href="https://script.google.com/macros/s/AKfycbyAwH2SQ3BjDZ3n4Gi2EwtDbxGwStKQGshEXaHFTcJeBiFvHbpuXSmpsL6To8k4PYju/exec">Login Portal ↗</a>
+      </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="beranda">
+    <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">Bimbingan Belajar Matematika</div>
-          <h1>Belajar Matematika Lebih <em>Terarah,</em> Terukur & Bertumbuh.</h1>
-          <p class="hero-copy">Selamat datang di SINERMA COURSE. Temukan pengalaman belajar matematika yang disesuaikan dengan kebutuhan siswa melalui pendampingan personal, kelas kelompok kecil, dan pembelajaran reguler.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/6285655486710?text=Halo%20SINERMA%20COURSE%2C%20saya%20ingin%20bertanya%20tentang%20program%20les." target="_blank" rel="noopener">Konsultasi Program <span>↗</span></a><a class="btn btn-outline" href="#program">Jelajahi Program ↓</a></div>
-          <div class="hero-note"><span>✦ <b>Privat</b> personal</span><span>✦ <b>Group</b> 5–8 siswa</span><span>✦ <b>Reguler</b> terstruktur</span></div>
+          <span class="eyebrow">✦ Bimbingan Belajar Matematika</span>
+          <h1>Belajar Matematika Lebih <span>Terarah, Terukur & Bertumbuh.</span></h1>
+          <p>SINERMA COURSE mendampingi proses belajar matematika melalui program les yang dapat disesuaikan dengan kebutuhan siswa, suasana belajar yang mendukung, dan pembelajaran yang terstruktur.</p>
+          <div class="hero-actions">
+            <a class="btn-gold" href="#program">Jelajahi Program Les</a>
+            <a class="btn-outline" href="https://script.google.com/macros/s/AKfycbyAwH2SQ3BjDZ3n4Gi2EwtDbxGwStKQGshEXaHFTcJeBiFvHbpuXSmpsL6To8k4PYju/exec">Masuk ke Portal</a>
+          </div>
         </div>
-        <div class="hero-panel">
-          <div class="panel-head"><strong>Pilihan Program SINERMA</strong><span>LEARN • GROW • ACHIEVE</span></div>
-          <div class="mini-program"><div class="mini-icon">♙</div><div><strong>Les Privat (1-on-1)</strong><small>Pendampingan personal dan jadwal fleksibel.</small></div></div>
-          <div class="mini-program"><div class="mini-icon">♧</div><div><strong>Les Group (5–8 Siswa)</strong><small>Diskusi interaktif dalam kelompok kecil.</small></div></div>
-          <div class="mini-program"><div class="mini-icon">▤</div><div><strong>Les Reguler</strong><small>Kurikulum terstruktur dan pendalaman konsep.</small></div></div>
-          <div class="panel-foot">Pembelajaran matematika untuk berbagai jenjang, dengan materi, video, modul, dan latihan yang dapat diakses melalui portal pembelajaran.</div>
-        </div>
+        <aside class="hero-note">
+          <div class="symbol">∑</div>
+          <h3>Ruang Tumbuh Prestasi</h3>
+          <p>Pendampingan belajar matematika untuk membantu siswa memahami konsep, berlatih, dan berkembang sesuai target belajarnya.</p>
+        </aside>
       </div>
     </section>
 
-    <div class="trust"><div class="wrap trust-grid">
-      <div class="trust-item"><strong>Pendampingan Personal</strong><small>Belajar sesuai kebutuhan siswa</small></div>
-      <div class="trust-item"><strong>Kelompok Kecil</strong><small>Interaksi dan diskusi lebih aktif</small></div>
-      <div class="trust-item"><strong>Portal Digital</strong><small>Materi, video, modul, dan latihan</small></div>
-    </div></div>
-
-    <section class="programs" id="program">
+    <section class="section" id="program">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">Program Bimbingan</div><h2>Pilih Cara Belajar yang Tepat</h2><p>SINERMA COURSE menyediakan tiga pilihan program bimbingan matematika. Setiap program memiliki pendekatan belajar yang berbeda sesuai kebutuhan siswa.</p></div>
-        <div class="program-grid">
-          <article class="program-card">
-            <div class="program-top blue"><div style="display:flex;align-items:center;gap:12px"><div class="program-symbol">♙</div><div><h3>Les Privat</h3><p>Pendampingan Eksklusif 1-on-1</p></div></div><span class="pill">1 GURU • 1 SISWA</span></div>
-            <div class="program-body"><p>Satu guru mendampingi satu siswa secara personal untuk fokus pada pemahaman konsep matematika dan target akademik.</p>
-              <div class="feature"><i>✓</i><span>Jadwal fleksibel menyesuaikan kesibukan siswa.</span></div>
-              <div class="feature"><i>✓</i><span>Pendampingan PR sekolah, ulangan harian, TKA, dan ujian masuk.</span></div>
-              <div class="feature"><i>✓</i><span>Pilihan tatap muka di SINERMA atau online melalui Zoom.</span></div>
+        <div class="section-head">
+          <div class="kicker">Pilihan Program</div>
+          <h2>Program Les SINERMA COURSE</h2>
+          <p>Pilih pola pendampingan belajar yang sesuai dengan kebutuhan.</p>
+        </div>
+        <div class="programs">
+          <article class="card">
+            <div class="card-top"><div class="card-icon">♙</div><div><h3>Program Les Privat</h3><small>Pendampingan Eksklusif 1-on-1</small></div></div>
+            <div class="card-body">
+              <p>Satu guru mendampingi satu siswa secara personal agar pembelajaran lebih fokus pada pemahaman konsep dan target akademik.</p>
+              <ul class="points">
+                <li><span class="check">✓</span> Jadwal fleksibel menyesuaikan kesibukan siswa</li>
+                <li><span class="check">✓</span> Pendampingan PR, ulangan harian, TKA, dan persiapan masuk perguruan tinggi</li>
+                <li><span class="check">✓</span> Pilihan tatap muka di SINERMA atau online melalui Zoom</li>
+              </ul>
             </div>
           </article>
-          <article class="program-card">
-            <div class="program-top amber"><div style="display:flex;align-items:center;gap:12px"><div class="program-symbol">♧</div><div><h3>Les Group</h3><p>Belajar Kolaboratif Kelompok Kecil</p></div></div><span class="pill">5–8 SISWA</span></div>
-            <div class="program-body"><p>Kelas kelompok kecil per jenjang kelas yang dirancang interaktif agar siswa aktif berdiskusi dan terpacu berprestasi.</p>
-              <div class="feature"><i>✓</i><span>Pertemuan rutin terjadwal 2 kali dalam seminggu.</span></div>
-              <div class="feature"><i>✓</i><span>Modul terstruktur dan bank latihan soal per bab.</span></div>
-              <div class="feature"><i>✓</i><span>Suasana belajar suportif dan evaluasi berkala.</span></div>
+          <article class="card">
+            <div class="card-top"><div class="card-icon">♧</div><div><h3>Program Les Group</h3><small>Belajar Kolaboratif · 5–8 Siswa</small></div></div>
+            <div class="card-body">
+              <p>Kelas kelompok kecil berdasarkan jenjang kelas yang dirancang interaktif agar siswa aktif berdiskusi dan terpacu berprestasi.</p>
+              <ul class="points">
+                <li><span class="check">✓</span> Pertemuan rutin terjadwal 2 kali dalam seminggu</li>
+                <li><span class="check">✓</span> Modul terstruktur dan bank latihan soal per bab</li>
+                <li><span class="check">✓</span> Suasana belajar suportif dan evaluasi berkala</li>
+              </ul>
             </div>
           </article>
-          <article class="program-card">
-            <div class="program-top green"><div style="display:flex;align-items:center;gap:12px"><div class="program-symbol">▤</div><div><h3>Les Reguler</h3><p>Pendalaman Kurikulum Sekolah</p></div></div><span class="pill">TERSTRUKTUR</span></div>
-            <div class="program-body"><p>Program pendampingan belajar matematika dengan kurikulum terstruktur dan pendalaman konsep secara rutin.</p>
-              <div class="feature"><i>✓</i><span>Belajar mengikuti materi dan kebutuhan pembelajaran siswa.</span></div>
-              <div class="feature"><i>✓</i><span>Penguatan pemahaman konsep secara bertahap.</span></div>
-              <div class="feature"><i>✓</i><span>Didukung materi belajar dan latihan soal.</span></div>
+          <article class="card">
+            <div class="card-top"><div class="card-icon">▤</div><div><h3>Program Les Reguler</h3><small>Pembelajaran Terstruktur</small></div></div>
+            <div class="card-body">
+              <p>Pendampingan belajar rutin untuk memperkuat fondasi matematika dan membantu siswa mengikuti pembelajaran secara bertahap.</p>
+              <ul class="points">
+                <li><span class="check">✓</span> Pendalaman materi dan konsep matematika</li>
+                <li><span class="check">✓</span> Pembelajaran secara terstruktur dan rutin</li>
+                <li><span class="check">✓</span> Latihan untuk mendukung perkembangan belajar</li>
+              </ul>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="jenjang">
+    <section class="section" id="keunggulan" style="padding-top:8px">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">Cakupan Pembelajaran</div><h2>Untuk Berbagai Jenjang Pendidikan</h2><p>Materi pembelajaran di portal SINERMA dapat dikelompokkan berdasarkan jenjang dan topik agar siswa lebih mudah menemukan bahan belajar.</p></div>
-        <div class="levels-grid">
-          <div class="level"><div class="emoji">📘</div><strong>SD / MI</strong><small>Pembelajaran matematika tingkat dasar.</small></div>
-          <div class="level"><div class="emoji">📐</div><strong>SMP / MTs</strong><small>Penguatan konsep matematika tingkat menengah.</small></div>
-          <div class="level"><div class="emoji">🎓</div><strong>SMA / SMK</strong><small>Pendalaman materi matematika tingkat lanjut.</small></div>
-          <div class="level"><div class="emoji">🏅</div><strong>Umum / Olimpiade</strong><small>Materi dan latihan untuk kebutuhan khusus.</small></div>
+        <div class="section-head">
+          <div class="kicker">Mengapa SINERMA?</div>
+          <h2>Keunggulan SINERMA COURSE</h2>
+          <p>Pendampingan belajar yang berfokus pada proses dan perkembangan siswa.</p>
+        </div>
+        <div class="advantages">
+          <article class="adv"><div class="adv-icon">◎</div><h3>Pendampingan Terarah</h3><p>Belajar disesuaikan dengan kebutuhan dan target akademik siswa.</p></article>
+          <article class="adv"><div class="adv-icon">▦</div><h3>Belajar Terstruktur</h3><p>Materi, modul, dan latihan disusun untuk mendukung proses belajar.</p></article>
+          <article class="adv"><div class="adv-icon">⌁</div><h3>Metode Fleksibel</h3><p>Tersedia pilihan pendampingan privat, kelompok kecil, dan reguler.</p></article>
+          <article class="adv"><div class="adv-icon">↗</div><h3>Evaluasi Berkala</h3><p>Perkembangan belajar dipantau melalui latihan dan evaluasi.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="method" id="pembelajaran">
+    <section class="login-band">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">Ekosistem Belajar Digital</div><h2>Belajar Lebih Terarah dengan Portal SINERMA</h2><p>Portal pembelajaran mendukung kegiatan belajar dengan sumber belajar digital yang dapat diakses sesuai akun pengguna.</p></div>
-        <div class="method-grid">
-          <div class="method-card"><div class="num">01</div><h3>Materi & Video</h3><p>Akses materi pembelajaran yang dilengkapi video YouTube untuk membantu siswa mempelajari kembali topik yang sedang dibahas.</p></div>
-          <div class="method-card"><div class="num">02</div><h3>Modul Pembelajaran</h3><p>Gunakan modul PDF dan bahan belajar yang disediakan untuk memperkuat pemahaman konsep matematika.</p></div>
-          <div class="method-card"><div class="num">03</div><h3>Latihan Soal</h3><p>Berlatih melalui tautan latihan soal, Google Form, atau kuis yang disediakan pada materi pembelajaran.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="portal">
-      <div class="wrap"><div class="portal-box"><div><div class="kicker">Portal Akademik</div><h2>Satu Portal untuk Aktivitas Belajar</h2><p>Masuk ke portal SINERMA COURSE untuk mengakses materi dan video, melihat program serta jadwal bimbingan, dan menggunakan layanan sesuai akun Siswa, Guru, atau Admin.</p></div><div class="portal-actions"><a class="btn btn-primary" href="https://script.google.com/macros/s/AKfycbyAwH2SQ3BjDZ3n4Gi2EwtDbxGwStKQGshEXaHFTcJeBiFvHbpuXSmpsL6To8k4PYju/exec" target="_blank" rel="noopener">Masuk Portal ↗</a><a class="btn btn-light" href="https://wa.me/6285655486710?text=Halo%20SINERMA%20COURSE" target="_blank" rel="noopener">Hubungi Kami</a></div></div></div>
-    </section>
-
-    <section class="contact" id="kontak">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">Informasi & Pendaftaran</div><h2>Mulai Perjalanan Belajarmu</h2><p>Hubungi SINERMA COURSE untuk mendapatkan informasi lebih lanjut mengenai pilihan program bimbingan.</p></div>
-        <div class="contact-grid">
-          <div class="contact-card dark"><h3>SINERMA COURSE</h3><p>Bimbingan Belajar Matematika<br>Belajar Matematika Lebih Terarah, Terukur & Bertumbuh.</p><div class="contact-line"><span>📍</span><div><b>Alamat</b>Jl. Basuki Rahmad Gg Melati No. 07 Tuban</div></div><div class="contact-line"><span>☎</span><div><b>WhatsApp</b>085655486710</div></div></div>
-          <div class="contact-card"><h3>Konsultasi Program</h3><p>Sampaikan jenjang pendidikan dan program yang ingin ditanyakan. Tim SINERMA COURSE dapat membantu memberikan informasi lebih lanjut.</p><a class="btn btn-primary" style="background:#07224d;color:#fff;margin-top:8px" href="https://wa.me/6285655486710?text=Halo%20SINERMA%20COURSE%2C%20saya%20ingin%20konsultasi%20program%20bimbingan." target="_blank" rel="noopener">Chat WhatsApp ↗</a></div>
+        <div class="login-panel">
+          <div><h2>Siap Memulai Perjalanan Belajar?</h2><p>Masuk ke portal SINERMA COURSE untuk mengakses layanan sesuai akun Anda.</p></div>
+          <a class="login" href="https://script.google.com/macros/s/AKfycbyAwH2SQ3BjDZ3n4Gi2EwtDbxGwStKQGshEXaHFTcJeBiFvHbpuXSmpsL6To8k4PYju/exec">LOGIN SINERMA COURSE&nbsp; ↗</a>
         </div>
       </div>
     </section>
   </main>
-  <footer><div class="wrap footer-inner"><span>© 2026 <strong>SINERMA COURSE</strong> Tuban. All rights reserved.</span><span>Digital Learning • Mathematics Course</span></div></footer>
-  <script>
-    const menuBtn=document.getElementById('menuBtn');
-    const navLinks=document.getElementById('navLinks');
-    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰';});
-    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
-  </script>
+
+  <footer><div class="wrap foot"><span>© 2026 SINERMA COURSE · Bimbingan Belajar Matematika</span><span>Jl. Basuki Rahmad Gg Melati No. 07, Tuban · WA 085655486710</span></div></footer>
 </body>
 </html>
